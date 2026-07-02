@@ -5,8 +5,17 @@ print("Fetching job listings... please wait")
 
 url = "https://jobicy.com/api/v2/remote-jobs"
 
-# Search with different terms to get more jobs
-search_terms = ["data analyst", "business analyst", "data engineer", "BI analyst"]
+# More search terms to get 100+ jobs
+search_terms = [
+    "data analyst",
+    "business analyst", 
+    "data engineer",
+    "BI analyst",
+    "reporting analyst",
+    "analytics manager",
+    "business intelligence",
+    "data analytics"
+]
 
 all_jobs = []
 
