@@ -52,7 +52,7 @@ Based on 45 real remote job listings collected via Jobicy API, July 2026:
 
 \*\*The surprising part?\*\* As someone actively job hunting, most postings
 
-I see ask for Power BI. But the data told a different story — because
+I see ask for Power BI. But the data told a different story because
 
 this dataset captures remote, tech-forward roles where AI and SQL dominate.
 
@@ -116,5 +116,5 @@ Currently open to Data Analyst roles in the US.
 
 
 
-👉 \[LinkedIn](www.linkedin.com/in/javeria-riaz-942584320)
+ \[LinkedIn](www.linkedin.com/in/javeria-riaz-942584320)
 
